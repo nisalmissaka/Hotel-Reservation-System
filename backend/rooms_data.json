@@ -1,0 +1,62 @@
+[
+{
+  "model": "backend.room",
+  "pk": 1,
+  "fields": {
+    "title": "Ocean View Luxury Suite",
+    "price": "25000.00",
+    "description": "A luxury room with a stunning view, modern amenities, and a comfortable king-sized bed.",
+    "image": "https://content.r9cdn.net/rimg/himg/ea/a6/27/ice-4208031-102415062-922464.jpg"
+  }
+},
+{
+  "model": "backend.room",
+  "pk": 2,
+  "fields": {
+    "title": "Family Room",
+    "price": "35000.00",
+    "description": "A spacious luxury family room featuring a stunning view, modern amenities, and comfortable king and twin beds for the whole family.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRlFjDOft24jePbqD5jro40tqGIEVqFNEleTUhrqqJOg&s=10"
+  }
+},
+{
+  "model": "backend.room",
+  "pk": 3,
+  "fields": {
+    "title": "Super Luxury Room",
+    "price": "55000.00",
+    "description": "An ultra-luxurious family space offering breathtaking panoramic views, world-class amenities, and plush king and twin beds for ultimate comfort.",
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/735569953.jpg?k=1a069c865401d40018efe6f09d62534bc7d706ff69ee24f1627e7290c7a301a1&o="
+  }
+},
+{
+  "model": "backend.room",
+  "pk": 4,
+  "fields": {
+    "title": "Deluxe Double Room",
+    "price": "55000.00",
+    "description": "A stylish Deluxe Double Room featuring a comfortable double bed, a private balcony with scenic views, and modern amenities for a relaxing stay..",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnqhB6c2cxbOOt6ScNq_-fSM7hrfrahaQQsCfeRYmtFw&s=10"
+  }
+},
+{
+  "model": "backend.room",
+  "pk": 5,
+  "fields": {
+    "title": "Deluxe Bed Double Room",
+    "price": "65000.00",
+    "description": "A stylish Deluxe Double Room featuring a plush double bed, a private balcony with scenic views, and premium modern amenities for a cozy stay.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr8giz_MYHghvoMisHGZn6DGVI36GTsPl8oTFM1-5oSA&s=10"
+  }
+},
+{
+  "model": "backend.room",
+  "pk": 6,
+  "fields": {
+    "title": "Singel Bed Room",
+    "price": "7500.00",
+    "description": "A cozy Single Bed Room featuring a comfortable single bed, modern amenities, a dedicated work desk, and a peaceful environment for solo travelers.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmM78tW9ToPiPBaIUxvedtPrd4g2qQAMBkOUv21EEN9Q&s=10"
+  }
+}
+]

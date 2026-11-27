@@ -1,0 +1,38 @@
+# Reference copy - active compose file is at root /docker-compose.yml
+services:
+  db:
+    image: postgres:15-alpine
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: hms_db
+      POSTGRES_USER: dbuser
+      POSTGRES_PASSWORD: dbpassword
+
+  backend:
+    build: ../../backend
+    working_dir: /app/backend
+    command: sh -c "python manage.py migrate && gunicorn backend.wsgi:application --bind 0.0.0.0:8000"
+    volumes:
+      - ../../backend:/app/backend
+    environment:
+      - PYTHONPATH=/app
+      - DB_HOST=db
+      - DB_NAME=hms_db
+      - DB_USER=dbuser
+      - DB_PASSWORD=dbpassword
+      - DB_PORT=5432
+    depends_on:
+      - db
+
+  frontend:
+    build: ../../frontend
+    ports:
+      - "80:80"
+    volumes:
+      - ../default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
